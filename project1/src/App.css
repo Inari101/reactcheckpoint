@@ -1,0 +1,24 @@
+#hero{
+    border: 2px solid;
+    margin: 50px;
+    border-radius: 5px;
+    text-align: center;
+}
+#main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    border: 2px dashed blue;
+    background-color: rgba(0, 255, 255, 0.307);
+    margin: 10px 30px;
+    align-items: center;
+    gap: 10px;
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+    color: red;
+}
+#navicon{
+width: 20px;
+}
